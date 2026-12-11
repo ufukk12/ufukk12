@@ -2,7 +2,7 @@
 
 🎓 Enerji Sistemleri Mühendisliği öğrencisiyim, fakat yolumu sadece enerjiyle sınırlamıyorum.  
 💻 Yazılım geliştirmeye tutkulu bir **Python ve geliştiricisiyim** ve karmaşık algoritmalarla düşünmeyi seviyorum.  
-⚡ Enerji + Yazılım birleşiminden doğan disiplinle, hem mühendislikte hem de yazılımda derinleşiyorum.  
+⚡ Enerji depolama teknolojileri ve yazılım birleşiminden doğan disiplinle, hem mühendislikte hem de yazılımda derinleşiyorum.  
 
 
 ## 📫 Bana Ulaş
